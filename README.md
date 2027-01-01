@@ -1,5 +1,7 @@
 # multitenant-saas-starter
 
+[![CI](https://github.com/mueezahmed455/multitenant-saas-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/multitenant-saas-starter/actions/workflows/ci.yml)
+
 Minimal, zero-dependency reference for multi-tenant SaaS authorization and isolation using Node.js v24 native TypeScript and a companion PostgreSQL Row-Level Security (RLS) migration.
 
 ## Scope
